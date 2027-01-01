@@ -13,7 +13,7 @@
   "description": "",
   "dependencies": {
     "autocannon": "^9.0.0",
-    "shell-quote": "^1.12.0"
+    "shell-quote": "^1.12.1"
   },
   "devDependencies": {
     "semistandard": "^17.0.0"

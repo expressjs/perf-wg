@@ -15,7 +15,7 @@
   "license": "ISC",
   "description": "",
   "dependencies": {
-    "@pkgjs/nv": "^0.3.0",
+    "@pkgjs/nv": "^1.0.0",
     "autocannon": "^9.0.0",
     "autocannon-compare": "^0.4.0"
   },
